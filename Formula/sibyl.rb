@@ -29,26 +29,26 @@ class Sibyl < Formula
   desc "Sibyl: AI-Path 株式会社の AI セッション記録 + transcript 統合 CLI"
   homepage "https://github.com/aipathjp/aipsibyl"
   license "Proprietary"
-  version "0.7.58"
+  version "0.7.59"
 
   on_macos do
     on_arm do
-      url "https://github.com/aipathjp/sibyl-dist/releases/download/v0.7.58/sibyl-0.7.58-darwin-arm64.tar.gz"
-      sha256 "01e0f192fdfcbc5e426cfcb610ffae9d38cd0f5c41a336a3edd667eb556b7ece"
+      url "https://github.com/aipathjp/sibyl-dist/releases/download/v0.7.59/sibyl-0.7.59-darwin-arm64.tar.gz"
+      sha256 "aec42518e1856852fc33ecd08aab2b1613413f378d1834a00c84d943770bf7d4"
     end
     on_intel do
-      url "https://github.com/aipathjp/sibyl-dist/releases/download/v0.7.58/sibyl-0.7.58-darwin-x64.tar.gz"
-      sha256 "6b7aa79a415a04fee2e675050175800dd2683bb541f8c17829dcc4effd90a66a"
+      url "https://github.com/aipathjp/sibyl-dist/releases/download/v0.7.59/sibyl-0.7.59-darwin-x64.tar.gz"
+      sha256 "51d0a0fc35b39694d4bd32aff32c8cc2889027ade326460bb3ea146ce653670f"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/aipathjp/sibyl-dist/releases/download/v0.7.58/sibyl-0.7.58-linux-arm64.tar.gz"
-      sha256 "306f5b5153d9d790a8e5320ce9476db7117014860bd262b17d6176dd73a9c9c9"
+      url "https://github.com/aipathjp/sibyl-dist/releases/download/v0.7.59/sibyl-0.7.59-linux-arm64.tar.gz"
+      sha256 "a53eabc2d8d19442c74c52d0750f606da38753f54a19e6e9e203cd59a6f12cec"
     end
     on_intel do
-      url "https://github.com/aipathjp/sibyl-dist/releases/download/v0.7.58/sibyl-0.7.58-linux-x64.tar.gz"
-      sha256 "53fef5196c60afed135faa8109d04e261f81c98e106c24c9da00667595d8d214"
+      url "https://github.com/aipathjp/sibyl-dist/releases/download/v0.7.59/sibyl-0.7.59-linux-x64.tar.gz"
+      sha256 "66c7dfdab0c57e9a89b625167f442a218a5153c4fcbda16ba1afd288d1bb2f89"
     end
   end
 
